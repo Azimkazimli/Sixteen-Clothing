@@ -1,0 +1,373 @@
+/*?----------------------------About-Us-Page---------------------------- */
+.about-us-section {
+    padding: 35px 0;
+
+    .about-us-container {
+        width: 77%;
+        display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+        gap: 1rem;
+
+        .section-title {
+            font-size: 28px;
+            font-weight: 400;
+            color: #1e1e1e;
+            margin: 1rem;
+        }
+
+        .about-us-content {
+            gap: 1rem;
+            padding: 1rem;
+            display: flex;
+            border-top: 1px solid #EEE;
+
+
+            .about-us-text {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+
+                .about-image {
+                    img {
+                        object-fit: cover;
+                        height: auto;
+                        max-width: 520px;
+                        overflow: hidden;
+                    }
+                }
+
+
+                p {
+                    font-size: 14px;
+                    font-weight: 400;
+                    color: #4a4a4a;
+                    line-height: 24px;
+                }
+
+                .social-icons {
+                    display: flex;
+                    gap: 8px;
+
+                    .social {
+                        background-color: #eee;
+                        color: #121212;
+                        width: 50px;
+                        padding: 15px;
+                        height: 50px;
+                        cursor: pointer;
+                        transition: .5s;
+
+                        &:hover {
+                            background-color: #f33f3f;
+                            color: #FFF;
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+/*?-------------------------------------------------------- */
+
+/*?----------------------------Our Company Section---------------------------- */
+
+.our-company-container {
+    position: relative;
+    width: 100%;
+
+
+    .our-company-img {
+        width: 100%;
+
+        img {
+            width: 100%;
+            height: 100%;
+            min-height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+    }
+
+    .title-txt {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: white;
+        padding: 0 15px;
+
+        h4 {
+            color: #f33f3f;
+            font-size: 22px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #fff;
+            font-size: 48px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-weight: 700;
+        }
+    }
+}
+
+.our-team {
+    padding: 35px 0;
+
+    .title-team {
+        display: flex;
+        justify-content: center;
+        max-width: 49%;
+
+        h2 {
+            font-size: 28px;
+            font-weight: 400;
+            color: #1e1e1e;
+            margin-bottom: 15px;
+        }
+    }
+
+    .team-container {
+        display: flex;
+        width: 83%;
+        flex-wrap: wrap;
+        margin: 0 auto;
+        padding: 1rem;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+
+        .team-card {
+            border: 1px solid #EEE;
+            width: 330px;
+            background-color: white;
+            overflow: hidden;
+
+            .team-img {
+                position: relative;
+
+                img {
+                    width: 100%;
+                    object-fit: cover;
+                    display: block;
+                }
+
+                .overlay {
+                    position: absolute;
+                    inset: 0;
+                    background: rgba(243, 63, 63, 0.9);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    opacity: 0;
+                    transition: .5s;
+
+                    .social-icons2 {
+                        display: flex;
+                        gap: 12px;
+
+                        .social {
+                            background-color: #eee;
+                            color: #121212;
+                            width: 50px;
+                            padding: 15px;
+                            height: 50px;
+                            cursor: pointer;
+                            transition: .5s;
+
+                            &:hover {
+                                color: #f33f3f;
+                            }
+                        }
+                    }
+                }
+
+                &:hover .overlay {
+                    opacity: 1;
+                }
+            }
+
+            .team-info {
+                text-align: center;
+                margin-bottom: 30px;
+
+                .team-name {
+                    font-size: 17px;
+                    color: #1a6692;
+                    margin: 1rem;
+                }
+
+                .team-role {
+                    display: block;
+                    font-size: 13px;
+                    color: #f33f3f;
+                    font-weight: 500;
+                    margin-bottom: 20px;
+                }
+
+                p {
+                    margin-bottom: 0px;
+                    font-size: 14px;
+                    font-weight: 300;
+                    color: #4a4a4a;
+                    line-height: 24px;
+                }
+            }
+        }
+    }
+}
+
+/*?-------------------------------------------------------- */
+
+/*?----------------------------Happy Partners Section---------------------------- */
+
+.happy-partners {
+    padding: 30px 0;
+
+    .container-partners {
+        display: flex;
+        gap: 1rem;
+        width: 80%;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        margin: 0 auto;
+
+        .partner-box {
+            width: 210px;
+
+            img {
+                width: 100%;
+                object-fit: cover;
+                overflow: hidden;
+            }
+        }
+    }
+}
+
+/*?-------------------------------------------------------- */
+
+
+
+
+/*?----------------------------About-Us-Page Responsive---------------------------- */
+@media (max-width: 992px) {
+    .about-us-section {
+        .about-us-container {
+            width: 100%;
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .about-us-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.5rem;
+
+                .about-image {
+                    img {
+                        max-width: 90%;
+                    }
+                }
+
+                .about-us-text {
+                    h4 {
+                        font-size: 16px;
+                    }
+
+                    p {
+                        font-size: 13px;
+                        line-height: 22px;
+                    }
+
+                    .social-icons {
+                        justify-content: center;
+
+                        .social {
+                            width: 45px;
+                            height: 45px;
+                            padding: 12px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 676px) {
+    .about-us-section {
+        .about-us-container {
+            .section-title {
+                font-size: 20px;
+            }
+
+            .about-us-content {
+                padding: 0.5rem;
+                gap: 1rem;
+
+                .about-us-text {
+                    h4 {
+                        font-size: 15px;
+                    }
+
+                    p {
+                        font-size: 12px;
+                        line-height: 20px;
+                    }
+
+                    .social-icons {
+                        gap: 6px;
+
+                        .social {
+                            width: 30px;
+                            height: 30px;
+                            padding: 10px;
+                        }
+                    }
+                }
+
+                .about-image {
+                    img {
+                        max-width: 100%;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/*?-------------------------------------------------------- */
+
+/*?----------------------------Our Company Responsive---------------------------- */
+@media (max-width: 992px) {
+    .title-txt h2 {
+        font-size: 36px;
+        letter-spacing: 3px;
+    }
+
+    .title-txt h4 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 576px) {
+    .title-txt h2 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .title-txt h4 {
+        font-size: 16px;
+    }
+}
+
+/*?-------------------------------------------------------- */
